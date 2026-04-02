@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Local site runtime artifacts
+logs/
+
+# Environment/local overrides
+.env
+.env.*
+
+# Node dependencies (if used in themes/plugins)
+node_modules/
+
+# Build/cache artifacts
+*.log
+*.tmp
+*.cache
